@@ -1,0 +1,650 @@
+2026-03-08 18:29:27,064 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-08 18:29:39,712 [INFO] httpx: HTTP Request: GET https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json "HTTP/1.1 200 OK"
+2026-03-08 18:29:49,379 [INFO] scalable_ai_job_hunter.tools.proxy_manager: ProxyManager: no proxies configured — direct connections will be used
+2026-03-08 18:32:20,119 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-08 18:32:28,667 [INFO] httpx: HTTP Request: GET https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json "HTTP/1.1 200 OK"
+2026-03-08 18:32:36,386 [INFO] scalable_ai_job_hunter.tools.proxy_manager: ProxyManager: no proxies configured — direct connections will be used
+2026-03-08 18:32:36,632 [INFO] crewai.cli.config: Using config path: C:\Users\PC\.config\crewai\settings.json
+2026-03-08 18:32:36,815 [WARNING] opentelemetry.attributes: Invalid type LLM for attribute 'model_name' value. Expected one of ['bool', 'str', 'bytes', 'int', 'float'] or a sequence of those types
+2026-03-08 18:32:37,083 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:33:02,591 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:33:02,645 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:33:02,934 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:33:27,368 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:33:27,375 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:33:27,617 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:34:02,255 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:34:02,260 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:34:02,576 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:34:30,588 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:34:30,594 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:34:30,906 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:34:58,175 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:34:58,181 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:34:58,418 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:35:46,752 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:35:46,758 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:35:47,013 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:36:18,412 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:36:18,417 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:36:18,690 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:36:47,961 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:36:47,975 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:36:48,259 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:37:17,656 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:37:17,665 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:37:17,892 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:37:49,307 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:37:49,311 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:37:49,556 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:38:54,938 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:38:54,944 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:38:55,206 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:39:32,708 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:39:32,721 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:39:32,941 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:39:59,721 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:39:59,727 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:39:59,977 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:40:30,991 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:40:30,999 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:40:31,213 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:40:59,458 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:40:59,461 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:40:59,671 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:41:39,056 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:41:39,063 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:41:39,297 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:42:07,419 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:42:07,426 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:42:07,709 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:42:35,449 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:42:35,466 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:42:35,694 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:43:02,343 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:43:02,351 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:43:02,611 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:43:34,779 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:43:34,784 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:43:35,047 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:44:08,181 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:44:08,188 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:44:08,440 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:44:38,750 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:44:38,755 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:44:38,981 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:45:05,777 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:45:05,781 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:45:06,010 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 18:45:36,908 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 18:45:36,911 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 18:45:37,179 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:21:51,192 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:21:51,205 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:21:52,539 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:23:02,078 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:23:02,166 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:23:02,561 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:23:53,400 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:23:53,415 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:23:53,643 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:25:05,337 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:25:05,351 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:25:05,560 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:28:33,278 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:28:33,394 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:28:33,601 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:29:13,479 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:29:13,484 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:29:13,791 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-08 23:29:20,332 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-08 23:29:20,337 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-08 23:29:20,359 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:07:08,834 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 02:07:08,852 [INFO] __main__: 🚀 Starting AI Job Hunter | Job: Data Analyst, Business Analyst, Data Scientist, Analytics Consultant, Data Engineer, Data Visualization Specialist, | Location: India, Germany, Netherlands, Canada, Remote, Europe, North America, Global, Worldwide, Anywhere | Max: 20
+2026-03-09 02:07:08,855 [INFO] __main__: 📡 Sources: Google Jobs, LinkedIn, Indeed, Naukri, Wellfound, Startup Boards
+2026-03-09 02:07:08,950 [INFO] crewai.cli.config: Using config path: C:\Users\PC\.config\crewai\settings.json
+2026-03-09 02:07:09,131 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:07:13,101 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:07:13,138 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:07:15,452 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:07:18,267 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:07:18,272 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:07:19,375 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:07:21,461 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:07:21,466 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:07:21,925 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:23,718 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:24,047 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:25,619 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:26,787 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:28,953 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:31,299 [WARNING] scalable_ai_job_hunter.tools.indeed_jobs_scraper: Indeed page start=0 failed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:31,552 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:33,177 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:33,470 [WARNING] scalable_ai_job_hunter.tools.indeed_jobs_scraper: Indeed page start=10 failed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:36,460 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://www.indeed.co.in/jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:40,971 [WARNING] scalable_ai_job_hunter.tools.indeed_jobs_scraper: Indeed page start=20 failed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://in.indeed.com/jobs'
+2026-03-09 02:07:40,998 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:07:43,051 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:07:43,055 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:07:43,314 [WARNING] scalable_ai_job_hunter.tools.async_http_client: Blocked (status=406) attempt 1 for https://www.naukri.com/jobapi/v3/search — trying Playwright
+2026-03-09 02:07:46,760 [WARNING] scalable_ai_job_hunter.tools.async_http_client: Blocked (status=406) attempt 1 for https://www.naukri.com/jobapi/v3/search — trying Playwright
+2026-03-09 02:07:51,531 [INFO] scalable_ai_job_hunter.tools.async_http_client: Playwright fetching: https://www.naukri.com/jobapi/v3/search?noOfResults=20&urlType=search_by_keyword&searchType=adv&keyword=Data+Analyst&location=&experience=4&pageNo=1&sort=1&seoKey=jobs-in-india&src=jobsearchDesk
+2026-03-09 02:07:51,594 [INFO] scalable_ai_job_hunter.tools.async_http_client: Playwright fetching: https://www.naukri.com/jobapi/v3/search?noOfResults=20&urlType=search_by_keyword&searchType=adv&keyword=Data+Analyst&location=&experience=4&pageNo=2&sort=1&seoKey=jobs-in-india&src=jobsearchDesk
+2026-03-09 02:07:52,444 [INFO] scalable_ai_job_hunter.tools.async_http_client: Playwright: 309 chars from https://www.naukri.com/jobapi/v3/search?noOfResults=20&urlType=search_by_keyword&searchType=adv&keyword=Data+Analyst&location=&experience=4&pageNo=2&sort=1&seoKey=jobs-in-india&src=jobsearchDesk
+2026-03-09 02:07:52,833 [INFO] scalable_ai_job_hunter.tools.async_http_client: Playwright: 309 chars from https://www.naukri.com/jobapi/v3/search?noOfResults=20&urlType=search_by_keyword&searchType=adv&keyword=Data+Analyst&location=&experience=4&pageNo=1&sort=1&seoKey=jobs-in-india&src=jobsearchDesk
+2026-03-09 02:07:53,124 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://www.naukri.com/data-analyst-jobs-2: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs-2'
+2026-03-09 02:07:53,928 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://www.naukri.com/data-analyst-jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs'
+2026-03-09 02:07:54,805 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://www.naukri.com/data-analyst-jobs-2: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs-2'
+2026-03-09 02:07:55,586 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://www.naukri.com/data-analyst-jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs'
+2026-03-09 02:07:57,993 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://www.naukri.com/data-analyst-jobs-2: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs-2'
+2026-03-09 02:07:58,998 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://www.naukri.com/data-analyst-jobs: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs'
+2026-03-09 02:08:02,504 [WARNING] scalable_ai_job_hunter.tools.naukri_scraper: Naukri HTML fallback page 2 failed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs-2'
+2026-03-09 02:08:03,500 [WARNING] scalable_ai_job_hunter.tools.naukri_scraper: Naukri HTML fallback page 1 failed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://www.naukri.com/data-analyst-jobs'
+2026-03-09 02:08:03,527 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:08:06,395 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:08:06,400 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:08:08,662 [INFO] scalable_ai_job_hunter.tools.async_http_client: Playwright fetching: https://wellfound.com/jobs?role=data-analyst&location=india
+2026-03-09 02:08:10,376 [INFO] scalable_ai_job_hunter.tools.async_http_client: Playwright: 2553 chars from https://wellfound.com/jobs?role=data-analyst&location=india
+2026-03-09 02:08:10,605 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:08:13,650 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:08:13,652 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:08:14,102 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/confluent/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/confluent/jobs'
+2026-03-09 02:08:14,244 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/vercel: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/vercel'
+2026-03-09 02:08:14,341 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/raycast: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/raycast'
+2026-03-09 02:08:14,399 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/linear: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/linear'
+2026-03-09 02:08:15,023 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/airbnb?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/airbnb?mode=json'
+2026-03-09 02:08:15,026 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/lyft?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/lyft?mode=json'
+2026-03-09 02:08:15,028 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/stripe?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/stripe?mode=json'
+2026-03-09 02:08:15,102 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/dbt-labs/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/dbt-labs/jobs'
+2026-03-09 02:08:15,753 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/snowflake/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/snowflake/jobs'
+2026-03-09 02:08:16,061 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/raycast: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/raycast'
+2026-03-09 02:08:16,064 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/figma?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/figma?mode=json'
+2026-03-09 02:08:16,065 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/census/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/census/jobs'
+2026-03-09 02:08:16,124 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/postman?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/postman?mode=json'
+2026-03-09 02:08:16,255 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/vercel: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/vercel'
+2026-03-09 02:08:16,358 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/linear: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/linear'
+2026-03-09 02:08:16,450 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/confluent/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/confluent/jobs'
+2026-03-09 02:08:16,849 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/lyft?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/lyft?mode=json'
+2026-03-09 02:08:16,898 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/dbt-labs/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/dbt-labs/jobs'
+2026-03-09 02:08:16,917 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/stripe?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/stripe?mode=json'
+2026-03-09 02:08:17,079 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/airbnb?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/airbnb?mode=json'
+2026-03-09 02:08:17,547 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/snowflake/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/snowflake/jobs'
+2026-03-09 02:08:17,904 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/census/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/census/jobs'
+2026-03-09 02:08:17,924 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/postman?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/postman?mode=json'
+2026-03-09 02:08:17,983 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/figma?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/figma?mode=json'
+2026-03-09 02:08:18,042 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/atlan/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/atlan/jobs'
+2026-03-09 02:08:19,366 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/vercel: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/vercel'
+2026-03-09 02:08:19,461 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/linear: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/linear'
+2026-03-09 02:08:19,468 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/raycast: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/raycast'
+2026-03-09 02:08:20,144 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/lyft?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/lyft?mode=json'
+2026-03-09 02:08:20,208 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/stripe?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/stripe?mode=json'
+2026-03-09 02:08:20,214 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/dbt-labs/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/dbt-labs/jobs'
+2026-03-09 02:08:20,243 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/confluent/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/confluent/jobs'
+2026-03-09 02:08:20,321 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/atlan/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/atlan/jobs'
+2026-03-09 02:08:20,363 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/airbnb?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/airbnb?mode=json'
+2026-03-09 02:08:21,217 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/census/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/census/jobs'
+2026-03-09 02:08:21,494 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/snowflake/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/snowflake/jobs'
+2026-03-09 02:08:21,716 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/postman?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/postman?mode=json'
+2026-03-09 02:08:21,789 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/figma?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/figma?mode=json'
+2026-03-09 02:08:23,643 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/atlan/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/atlan/jobs'
+2026-03-09 02:08:24,426 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/zed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/zed'
+2026-03-09 02:08:24,428 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/tinybird: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/tinybird'
+2026-03-09 02:08:24,431 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/arc: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/arc'
+2026-03-09 02:08:24,957 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/notion?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/notion?mode=json'
+2026-03-09 02:08:25,009 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/castor/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/castor/jobs'
+2026-03-09 02:08:25,057 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/monte-carlo/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/monte-carlo/jobs'
+2026-03-09 02:08:25,172 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/scale-ai?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/scale-ai?mode=json'
+2026-03-09 02:08:25,339 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/airtable?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/airtable?mode=json'
+2026-03-09 02:08:26,016 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/anomalo/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/anomalo/jobs'
+2026-03-09 02:08:26,389 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/tinybird: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/tinybird'
+2026-03-09 02:08:26,397 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/arc: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/arc'
+2026-03-09 02:08:26,547 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/zed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/zed'
+2026-03-09 02:08:26,564 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/brex?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/brex?mode=json'
+2026-03-09 02:08:26,798 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/soda-data/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/soda-data/jobs'
+2026-03-09 02:08:26,804 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/castor/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/castor/jobs'
+2026-03-09 02:08:26,891 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/notion?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/notion?mode=json'
+2026-03-09 02:08:26,965 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/scale-ai?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/scale-ai?mode=json'
+2026-03-09 02:08:27,135 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/rippling?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/rippling?mode=json'
+2026-03-09 02:08:27,366 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/monte-carlo/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/monte-carlo/jobs'
+2026-03-09 02:08:27,441 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/airtable?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/airtable?mode=json'
+2026-03-09 02:08:27,780 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/anomalo/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/anomalo/jobs'
+2026-03-09 02:08:28,809 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/soda-data/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/soda-data/jobs'
+2026-03-09 02:08:29,016 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/re-data/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/re-data/jobs'
+2026-03-09 02:08:29,098 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/rippling?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/rippling?mode=json'
+2026-03-09 02:08:29,257 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/brex?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/brex?mode=json'
+2026-03-09 02:08:29,804 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/zed: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/zed'
+2026-03-09 02:08:29,885 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/tinybird: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/tinybird'
+2026-03-09 02:08:29,887 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/arc: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/arc'
+2026-03-09 02:08:30,121 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/castor/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/castor/jobs'
+2026-03-09 02:08:30,205 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/notion?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/notion?mode=json'
+2026-03-09 02:08:30,284 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/scale-ai?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/scale-ai?mode=json'
+2026-03-09 02:08:30,664 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/monte-carlo/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/monte-carlo/jobs'
+2026-03-09 02:08:30,818 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/airtable?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/airtable?mode=json'
+2026-03-09 02:08:31,096 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/anomalo/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/anomalo/jobs'
+2026-03-09 02:08:31,313 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/re-data/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/re-data/jobs'
+2026-03-09 02:08:32,147 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/soda-data/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/soda-data/jobs'
+2026-03-09 02:08:32,607 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/brex?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/brex?mode=json'
+2026-03-09 02:08:34,593 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/re-data/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/re-data/jobs'
+2026-03-09 02:08:34,749 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/neon: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/neon'
+2026-03-09 02:08:34,770 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/turso: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/turso'
+2026-03-09 02:08:34,801 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/supabase: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/supabase'
+2026-03-09 02:08:34,908 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://boards-api.greenhouse.io/v1/boards/lightdash/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/lightdash/jobs'
+2026-03-09 02:08:34,954 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/rippling?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/rippling?mode=json'
+2026-03-09 02:08:35,067 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/carta?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/carta?mode=json'
+2026-03-09 02:08:35,141 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/lattice?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/lattice?mode=json'
+2026-03-09 02:08:35,713 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/segment?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/segment?mode=json'
+2026-03-09 02:08:36,588 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/supabase: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/supabase'
+2026-03-09 02:08:36,748 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://boards-api.greenhouse.io/v1/boards/lightdash/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/lightdash/jobs'
+2026-03-09 02:08:36,764 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/neon: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/neon'
+2026-03-09 02:08:36,770 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/turso: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/turso'
+2026-03-09 02:08:36,912 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/carta?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/carta?mode=json'
+2026-03-09 02:08:36,987 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/lattice?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/lattice?mode=json'
+2026-03-09 02:08:37,548 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/amplitude?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/amplitude?mode=json'
+2026-03-09 02:08:39,371 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/amplitude?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/amplitude?mode=json'
+2026-03-09 02:08:39,738 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://api.lever.co/v0/postings/retool?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/retool?mode=json'
+2026-03-09 02:08:39,833 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/neon: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/neon'
+2026-03-09 02:08:40,014 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/supabase: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/supabase'
+2026-03-09 02:08:40,041 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://boards-api.greenhouse.io/v1/boards/lightdash/jobs: 404, message='Not Found', url='https://boards-api.greenhouse.io/v1/boards/lightdash/jobs'
+2026-03-09 02:08:40,139 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/turso: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/turso'
+2026-03-09 02:08:40,199 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/carta?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/carta?mode=json'
+2026-03-09 02:08:40,298 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/lattice?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/lattice?mode=json'
+2026-03-09 02:08:44,550 [INFO] scalable_ai_job_hunter.tools.startup_job_boards_scraper: Greenhouse: found 985 jobs
+2026-03-09 02:08:44,842 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 1 for https://jobs.ashbyhq.com/planetscale: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/planetscale'
+2026-03-09 02:08:45,493 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/segment?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/segment?mode=json'
+2026-03-09 02:08:45,494 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://api.lever.co/v0/postings/retool?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/retool?mode=json'
+2026-03-09 02:08:46,742 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 2 for https://jobs.ashbyhq.com/planetscale: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/planetscale'
+2026-03-09 02:08:48,810 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/retool?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/retool?mode=json'
+2026-03-09 02:08:48,866 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/amplitude?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/amplitude?mode=json'
+2026-03-09 02:08:48,917 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://api.lever.co/v0/postings/segment?mode=json: 404, message='Not Found', url='https://api.lever.co/v0/postings/segment?mode=json'
+2026-03-09 02:08:50,116 [WARNING] scalable_ai_job_hunter.tools.async_http_client: aiohttp error attempt 3 for https://jobs.ashbyhq.com/planetscale: 400, message='Can not decode content-encoding: brotli (br). Please install `Brotli`', url='https://jobs.ashbyhq.com/planetscale'
+2026-03-09 02:08:53,421 [INFO] scalable_ai_job_hunter.tools.startup_job_boards_scraper: Lever: found 0 jobs
+2026-03-09 02:08:54,629 [INFO] scalable_ai_job_hunter.tools.startup_job_boards_scraper: Ashby: found 0 jobs
+2026-03-09 02:08:54,686 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:02,155 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:02,176 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:02,298 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:10,888 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:10,898 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:11,003 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:18,048 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:18,056 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:18,171 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:20,425 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:20,430 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:20,581 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:28,290 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:28,294 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:28,489 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:31,385 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:31,391 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:31,494 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:35,682 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:35,687 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:35,817 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:39,913 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:39,919 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:40,042 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:46,763 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:46,775 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:46,939 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:53,080 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:53,089 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:53,269 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:09:57,927 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:09:57,943 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:09:58,090 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:02,735 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:02,743 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:02,936 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:07,260 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:07,266 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:07,430 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:12,487 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:12,491 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:12,702 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:17,676 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:17,679 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:17,854 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:22,191 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:22,197 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:22,369 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:27,377 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:27,382 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:27,562 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:32,425 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:32,434 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:32,568 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:36,839 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:36,846 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:37,055 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:41,582 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:41,586 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:41,673 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:46,762 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:46,765 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:46,946 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:51,059 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:51,062 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:51,202 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:55,307 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:55,318 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:55,498 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:10:59,336 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:10:59,355 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:10:59,493 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:03,475 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:03,490 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:03,696 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:07,410 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:07,418 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:07,619 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:12,187 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:12,190 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:12,461 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:16,968 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:16,975 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:17,129 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:21,798 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:21,804 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:22,052 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:26,040 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:26,045 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:26,193 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:31,513 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:31,518 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:31,677 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:36,840 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:36,844 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:36,965 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:41,105 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:41,109 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:41,234 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:45,069 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:45,074 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:45,278 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:49,364 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:49,371 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:49,435 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:54,580 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:54,589 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:54,763 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:11:56,217 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:11:56,225 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:11:56,427 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:03,281 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:03,284 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:03,453 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:06,532 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:06,536 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:06,782 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:08,441 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:08,453 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:21,639 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:37,464 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:37,467 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:37,664 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:40,351 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:40,355 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:40,572 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:41,962 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:41,968 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:42,349 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:43,398 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:43,404 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:43,683 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:45,143 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:45,146 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:45,360 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:46,386 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:46,393 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:46,980 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:12:57,422 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:12:57,428 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:12:57,584 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:13:02,365 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:13:02,368 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:13:02,564 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:13:08,381 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:13:08,385 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:13:08,462 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:13:10,468 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:13:10,473 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:13:10,596 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 02:13:18,874 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 02:13:18,882 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 02:13:40,709 [INFO] __main__: ✅ Job Hunter completed successfully
+2026-03-09 03:40:33,618 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:36,674 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:36,687 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:36,797 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:36,822 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:36,915 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:37,951 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:37,960 [WARNING] dotenv.main: python-dotenv could not parse statement starting at line 13
+2026-03-09 03:40:44,312 [INFO] httpx: HTTP Request: GET https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json "HTTP/1.1 200 OK"
+2026-03-09 03:40:54,415 [INFO] scalable_ai_job_hunter.tools.proxy_manager: ProxyManager: no proxies configured — direct connections will be used
+2026-03-09 03:40:54,641 [INFO] __main__: 🚀 Starting AI Job Hunter | title=Data Analyst, Business Analyst, Data Scientist, Analytics Consultant, Data Engineer, Data Visualization Specialist, | location=India, Germany, Netherlands, Canada, Remote, Europe, North America, Global, Worldwide, Anywhere | max=20
+2026-03-09 03:40:54,643 [INFO] __main__: 📡 Platforms: Google Jobs, LinkedIn, Indeed, Naukri, Wellfound, Startup Boards
+2026-03-09 03:40:54,748 [INFO] crewai.cli.config: Using config path: C:\Users\PC\.config\crewai\settings.json
+2026-03-09 03:40:54,915 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:41:40,079 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:41:40,103 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:41:40,203 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:41:43,047 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:41:43,061 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:41:43,189 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:14,650 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:14,657 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:14,847 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:18,866 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:18,879 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:18,986 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:24,752 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:24,754 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:24,879 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:30,666 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:30,673 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:30,842 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:45,339 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:45,346 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:45,533 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:51,940 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:51,948 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:52,091 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:54,617 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:54,621 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:54,786 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:42:58,088 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:42:58,097 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:42:58,230 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:04,065 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:04,076 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:04,231 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:07,599 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:07,621 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:07,735 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:11,905 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:11,912 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:12,070 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:15,461 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:15,466 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:15,584 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:18,746 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:18,755 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:18,897 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:23,057 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:23,069 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:23,300 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:26,779 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:26,788 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:26,844 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:31,067 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:31,071 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:31,112 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:34,708 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:34,716 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:34,925 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:42,106 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:42,110 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:42,281 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:43,977 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:43,981 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:44,151 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:46,561 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:46,567 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:46,725 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:48,234 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:48,239 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:48,353 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:50,753 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:50,761 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:50,935 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:53,088 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:53,092 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:53,226 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:55,563 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:55,574 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:55,770 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:43:58,117 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:43:58,124 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:43:58,356 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:44:01,448 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:44:01,452 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:44:01,572 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:44:06,189 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:44:06,199 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:44:06,436 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:44:12,526 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:44:12,531 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:44:12,647 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:44:14,732 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:44:14,736 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:44:14,918 [INFO] LiteLLM: 
+LiteLLM completion() model= gpt-4o-mini; provider = openai
+2026-03-09 03:44:25,670 [INFO] httpx: HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-03-09 03:44:25,677 [INFO] LiteLLM: Wrapper: Completed Call, calling success_handler
+2026-03-09 03:44:46,708 [INFO] __main__: jobs table not found — no jobs to process yet (first run?)
+2026-03-09 03:44:46,711 [INFO] __main__: Jobs queued for processing: 0
+2026-03-09 03:44:46,760 [INFO] __main__: ✅ Run complete — processed: 0 | skipped (low score): 0 | errors: 0

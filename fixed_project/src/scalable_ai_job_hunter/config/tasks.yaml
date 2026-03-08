@@ -1,0 +1,140 @@
+---
+large_scale_job_discovery:
+  description: >
+    Search for "{job_title}" jobs in {location} across all available platforms
+    (Google Jobs, LinkedIn, Indeed, Naukri, Wellfound, Startup Boards).
+    Collect up to {max_results} jobs per platform. Store all results in the
+    SQLite database using the job_database_manager tool (insert_jobs action).
+    Return a JSON summary of total jobs found per source.
+  expected_output: >
+    JSON summary with total_jobs_found, source_breakdown (jobs per platform),
+    and a sample of 5 job listings showing title, company, location, url, source.
+  agent: multi_source_job_search_specialist
+
+job_deduplication_quality_control:
+  description: >
+    Retrieve all jobs from the database (job_database_manager get_jobs action).
+    Run deduplication using the job_deduplication_tool (deduplicate_batch action).
+    Report statistics: total before, total after, duplicates removed, deduplication rate.
+  expected_output: >
+    Deduplication report showing: original_count, final_count, duplicates_removed,
+    deduplication_rate percentage. List any notable duplicate groups found.
+  agent: data_cleaning_deduplication_specialist
+  context:
+    - large_scale_job_discovery
+
+detailed_job_description_analysis:
+  description: >
+    Analyze the deduplicated job list. For each job extract: company, exact job title,
+    location, country, remote_option, required_skills, years_experience, tools,
+    salary_range, visa_keywords, and a brief job summary. Store enhanced data back
+    to the database.
+  expected_output: >
+    Structured analysis of top 20 jobs with extracted fields. JSON format with
+    company, job_title, location, remote_option, required_skills, experience_years,
+    salary_range, visa_keywords, summary for each job.
+  agent: job_description_analyzer
+  context:
+    - job_deduplication_quality_control
+
+analyze_visa_sponsorship_likelihood:
+  description: >
+    For each analyzed job, calculate a visa_probability score (0-100) based on
+    keyword detection: "visa sponsorship", "relocation support", "work permit",
+    "EU Blue Card", "H1B", "international candidates welcome", etc.
+    Classify as High (70-100), Medium (30-69), Low (1-29), or None (0).
+  expected_output: >
+    Enhanced job dataset with visa_probability score, visa_keywords_detected list,
+    sponsorship_likelihood classification, and supporting context for each job.
+    Include summary statistics of sponsorship distribution.
+  agent: visa_sponsorship_analyzer
+  context:
+    - detailed_job_description_analysis
+
+enhanced_match_scoring_priority_assignment:
+  description: >
+    Score each job against {candidate_name}'s profile using the JobMatcherTool
+    (calculate_match_score action). Candidate: {candidate_experience},
+    skills: {candidate_skills}, target locations: {target_countries}.
+    Store match_score in database using update_status action.
+  expected_output: >
+    All jobs scored with match_score (0-100), match_level, breakdown by factor
+    (skills, experience, location, visa, salary), and recommendation for each job.
+    Include average score and top 10 matches ranked.
+  agent: enhanced_job_match_evaluator
+  context:
+    - analyze_visa_sponsorship_likelihood
+
+filter_jobs_by_match_score_threshold:
+  description: >
+    Filter jobs: KEEP only those with match_score >= {min_match_score}.
+    Use job_database_manager get_jobs with min_score={min_match_score}.
+    Remove all jobs below threshold. Provide filtering statistics.
+  expected_output: >
+    Filtered dataset with only QUALIFIED jobs (match_score >= {min_match_score}).
+    Statistics: total_evaluated, qualified_count, skipped_count, qualification_rate%,
+    average_score of qualified jobs. List all qualified jobs with full details.
+  agent: job_quality_filter
+  context:
+    - enhanced_match_scoring_priority_assignment
+
+resume_template_optimization_generation:
+  description: >
+    For each qualified job, generate a tailored resume using the appropriate tool:
+    - match_score >= 90: use AIResumeGeneratorTool
+    - match_score 75-89: use ResumeTemplateSystem
+    Select the template matching the job type (data_analyst, business_analyst,
+    powerbi_developer, analytics_engineer). Apply country-specific formatting.
+    Save resume path in database.
+  expected_output: >
+    Summary of resumes generated: count, tool used per job, template type,
+    country format, ATS compatibility score for each. List of jobs with their
+    tailored resume content and cover letters where applicable.
+  agent: ats_resume_generator
+  context:
+    - filter_jobs_by_match_score_threshold
+
+application_tracking_lifecycle_management:
+  description: >
+    Add all qualified jobs to the Application Tracker (add_application action).
+    Set follow_up_date to 7 days from today for each. Generate a summary report
+    using the summary action. Export full tracking data.
+  expected_output: >
+    Application tracking database with all qualified jobs added (status: NOT_APPLIED).
+    Summary showing total tracked, status breakdown, average match score.
+    List of upcoming follow-up dates. Exported tracking data in JSON format.
+  agent: application_tracker_specialist
+  context:
+    - resume_template_optimization_generation
+
+job_analytics_performance_insights:
+  description: >
+    Run comprehensive analytics on the entire job search session using
+    JobSearchAnalyticsTool. Analyze: discovery efficiency, match distributions,
+    geographic trends, visa patterns, qualification rates. Retrieve final stats
+    from database using get_stats action.
+  expected_output: >
+    Analytics report with: total_jobs_scraped, jobs_per_source, match_distribution
+    (90-100, 80-89, 70-79, <70), geographic_breakdown, visa_sponsorship_stats,
+    qualification_rate, top_companies, recommendations for scaling to 30,000+ jobs.
+  agent: job_search_analytics_specialist
+  context:
+    - application_tracking_lifecycle_management
+
+final_job_applications_report_with_tailored_resumes:
+  description: >
+    Compile the comprehensive final report for {candidate_name}'s job search.
+    Consolidate: all qualified jobs (match_score >= {min_match_score}),
+    tailored resumes, application tracking data, and analytics insights.
+    Present as an actionable job application package.
+  expected_output: >
+    Complete job application package containing:
+    1) Prioritized list of qualified jobs with match scores and recommendations
+    2) Resume and cover letter summary for each position
+    3) Application tracking status and follow-up schedule
+    4) Analytics summary with key metrics
+    5) Next steps and recommended action plan
+    Formatted as a structured report ready for immediate use.
+  agent: job_data_analyst
+  context:
+    - job_analytics_performance_insights
